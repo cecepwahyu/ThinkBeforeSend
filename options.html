@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Confirm Send Settings</title>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; padding: 16px; max-width: 720px; }
+      textarea { width: 100%; min-height: 160px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .row { margin: 12px 0; }
+      .hint { color: #666; font-size: 13px; }
+      button { padding: 8px 12px; cursor: pointer; }
+      .ok { color: #0a0; font-size: 13px; display: none; }
+    </style>
+  </head>
+  <body>
+    <h2>Protected Groups / Chats</h2>
+
+    <div class="row">
+      <p class="hint">
+        One rule per line. If the current chat title matches any rule, you’ll get a confirmation before sending.<br/>
+        Rules can be plain text (substring match) OR regex between slashes, e.g. <code>/^HR - .*/</code>
+      </p>
+      <textarea id="rules" placeholder="Example:
+HR - Recruitment
+Finance Team
+/^BOD.*$/"></textarea>
+    </div>
+
+    <div class="row">
+      <label>
+        <input type="checkbox" id="confirmEverywhere" />
+        Confirm on ALL chats (not recommended)
+      </label>
+    </div>
+
+    <div class="row">
+      <button id="save">Save</button>
+      <span class="ok" id="saved">Saved ✅</span>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>

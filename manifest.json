@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Confirm Send to Protected Groups",
+  "version": "1.0.1",
+  "description": "Shows a confirmation dialog before sending messages to protected groups/chats (WhatsApp Web, Telegram Web).",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "https://web.telegram.org/*"
+  ],
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*",
+        "https://web.telegram.org/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
