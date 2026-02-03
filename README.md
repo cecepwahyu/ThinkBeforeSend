@@ -1,6 +1,6 @@
-# SendSure
+# ThinkBeforeSend
 
-**SendSure** is a lightweight Chromium extension that adds a confirmation step before sending messages on **WhatsApp Web** and **Telegram Web**.
+**ThinkBeforeSend** is a lightweight Chromium extension that adds a confirmation step before sending messages on **WhatsApp Web** and **Telegram Web**.
 
 It helps prevent costly mistakes such as sending sensitive messages to the wrong chat, group, or recipient—especially in professional and enterprise environments.
 
@@ -31,7 +31,7 @@ It helps prevent costly mistakes such as sending sensitive messages to the wrong
 
 ## 🧠 How It Works
 
-SendSure monitors send actions on supported platforms:
+ThinkBeforeSend monitors send actions on supported platforms:
 - Clicking the **Send** button
 - Pressing **Enter** to send
 - Sending messages via **Forward dialogs**
